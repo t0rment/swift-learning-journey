@@ -1,0 +1,80 @@
+import UIKit
+
+/* DICTIONARIES
+ 
+ 1. kodda “nil” niyə çap olunur?
+ var data = ["id": "1234"]
+ print(data[“name"])
+
+ 2. dictionary-də bütün key-ləri çap edin
+ let capitals = ["USA": "Washington", "UK": "London", "Japan": “Tokyo"]
+
+ 3. kodun nəticəsini nədir:
+ var scores = ["Ali": 90, "Veli": 85]
+ scores["Ali"] = 100
+ print(scores)
+
+ 4. kodda “Paris” əvəzinə “Lyon” yazmaq üçün nə etmək lazımdır?
+ var cities = ["France": "Paris", "Italy": “Rome"]
+
+ 5. kodda nə çap olunacaq?
+ var capitals = ["Azerbaijan": "Baku", "France": "Paris"]
+ print(capitals[“Germany"])
+
+ 6. kodun nəticəsini izah et:
+ var users = ["Aysel": 25, "Shamkhal": 29]
+ users.removeValue(forKey: "Aysel")
+ print(users)*/
+
+
+//1 ya key ya value dict icinde yoxdu deye
+//2
+/*let capitals = ["USA": "Washington", "UK": "London", "Japan": "Tokyo"]
+
+for key in capitals.keys {
+    print(key)
+}
+//3 ["Ali": 100, "Veli": 85]
+// 4
+var cities = ["France": "Paris", "Italy": "Rome"]
+cities["France"] = "Lyon"
+print(cities)*/
+
+//LOOPS
+/*1. yalnız “Swift” sözlərinin sayını hesabla
+let words = ["Swift", "iOS", "Swift", "UIKit", "SwiftUI", "Swift"]
+
+2. 1-dən 20-yə qədər olan ədədlərdən cüt olanları print edin
+
+3. 1-dən 20-yə qədər olan ədədlərdən tək olanları print edin*/
+
+/*//1
+let words = ["Swift", "iOS", "Swift", "UIKit", "SwiftUI", "Swift"]
+var count = 0
+for word in words {
+    if word == "Swift" {
+        count += 1
+    }
+}
+print(count)
+
+//2
+for number in 1...20 {
+    if number % 2 == 0 {
+        print(number)
+    }
+}
+
+
+//3
+for number in 1...20 {
+    if number % 2 != 0 {
+        print(number)
+    }
+}
+*/
+
+
+
+
+
